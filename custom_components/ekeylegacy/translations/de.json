@@ -1,0 +1,24 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet"
+        },
+        "error": {
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "delimiter": "Trennzeichen",
+                    "port": "Port",
+                    "type": "Gerätetyp"
+                },
+                "data_description": {
+                    "delimiter": "Welches Zeichen trennt die Datenfelder?",
+                    "port": "Port für den Empfang der Daten",
+                    "type": "Protokoll (Home, Multi oder rare)"
+                }
+            }
+        }
+    }
+}
